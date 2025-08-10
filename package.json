@@ -1,0 +1,15 @@
+{
+  "name": "pptx-translator-netlify-free",
+  "version": "1.0.1",
+  "private": true,
+  "scripts": {
+    "start": "netlify dev"
+  },
+  "dependencies": {
+    "jszip": "3.10.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.33.1"
+  }
+}
